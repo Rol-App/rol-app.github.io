@@ -168,7 +168,6 @@ em { font-style: normal; color: var(--claro); font-weight: 500; }
 .oferta .caixa { display: grid; gap: 48px; align-items: center; }
 .oferta .texto { max-width: 60ch; }
 .oferta .texto p { margin-top: 18px; }
-.oferta .texto .ref { margin-top: 10px; font: 500 23px/1.2 var(--titulo); font-feature-settings: 'lnum'; color: var(--ouro-claro); }
 .oferta .calmo { color: var(--calmo); }
 .nicho { width: min(360px, 100%); margin-inline: auto; padding: 74px 28px 26px; display: grid; justify-items: center; gap: 14px; text-align: center; background: var(--carvao); border: 2px solid var(--ouro); border-radius: 50% 50% 14px 14px / 150px 150px 14px 14px; }
 .nicho h3 { font: 600 28px/1.15 var(--titulo); }
