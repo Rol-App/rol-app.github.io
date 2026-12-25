@@ -1,0 +1,11 @@
+{
+  "name": "rol-site",
+  "private": true,
+  "description": "Site de apresentação do Rol",
+  "author": "Rev. Bruno Maciel",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "scripts": {
+    "site": "node scripts/site.mjs"
+  }
+}
