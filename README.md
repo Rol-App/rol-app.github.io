@@ -8,6 +8,7 @@ O programa, as versões e a documentação ficam em [brunomaciel-arch/Rol](https
 
 - **Textos:** `site/index.html`. **Aparência:** `site/estilo.css`. **Imagens:** `site/img/`.
 - Cada envio à `main` publica o site em cerca de um minuto (*Actions → Site*).
+- Em **Settings → Pages**, o campo **Source** precisa ficar em **GitHub Actions**. No modo *Deploy from a branch*, o GitHub publica este README no lugar do site.
 - Os textos entre chaves duplas (`{{VERSAO}}`, `{{URL_INSTALADOR}}`…) são preenchidos na publicação. Não os apague.
 
 ## Links de download
